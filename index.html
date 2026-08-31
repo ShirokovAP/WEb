@@ -1,470 +1,655 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta
-    name="description"
-    content="Широков Александр Павлович — инженер IT-инфраструктуры и системный архитектор. Проектирование, стабилизация и развитие IT-среды без хаоса и простоев."
-  >
-  <meta
-    name="keywords"
-    content="инженер IT-инфраструктуры, системный архитектор, сети, серверная инфраструктура, мониторинг, безопасность, IT для бизнеса"
-  >
-  <meta name="author" content="Широков Александр Павлович">
-  <meta property="og:title" content="Широков Александр Павлович | Инженер IT-инфраструктуры">
-  <meta
-    property="og:description"
-    content="Сайт инженера IT-инфраструктуры: проектирование, надежность, контроль, безопасность и системный подход к IT."
-  >
-  <meta property="og:type" content="website">
-  <title>Широков Александр Павлович | Инженер IT-инфраструктуры</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
-    rel="stylesheet"
-  >
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    referrerpolicy="no-referrer"
-  >
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Инженер IT-инфраструктуры: сети, серверы, виртуализация, безопасность, мониторинг. Евпатория / удалённо.">
+<meta property="og:title" content="Александр Широков — инженер IT-инфраструктуры">
+<meta property="og:description" content="Проектирую инфраструктуру, которая работает как единая система.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shirokovap.github.io/WEb/">
+<meta property="og:url" content="https://shirokovap.github.io/WEb/">
+<meta property="og:image" content="https://shirokovap.github.io/WEb/assets/photo-hero.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="1000">
+<meta property="og:locale" content="ru_RU">
+<meta name="robots" content="index,follow">
+<meta name="author" content="Широков Александр Павлович">
+<meta name="theme-color" content="#03050B">
+<title>Александр Широков · IT Infrastructure Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?display=swap&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,700;14..32,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Широков Александр Павлович",
+  "jobTitle": "IT Infrastructure Engineer",
+  "description": "Инженер IT-инфраструктуры: сети, серверы, виртуализация, безопасность, мониторинг.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Евпатория",
+    "addressCountry": "RU"
+  },
+  "email": "gs.shirokov.ap@gmail.com",
+  "telephone": "+79786770274",
+  "knowsAbout": ["MikroTik","Hyper-V","Windows Server","Linux","Zabbix","Synology NAS","FreePBX","VPN","VLAN","Active Directory"]
+}
+</script>
 </head>
 <body>
-  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
-  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top">
-        <span class="brand-mark">AS</span>
-        <span class="brand-text">Широков А.П.</span>
-      </a>
+<!-- ═══ WORLD ═══ -->
+<div class="atm" aria-hidden="true"><div class="atm-b a1"></div><div class="atm-b a2"></div><div class="atm-b a3"></div></div>
+<div class="grid-tex" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div id="cg" aria-hidden="true"></div>
+<div id="pb" role="progressbar" aria-label="Прогресс прокрутки"></div>
+<button id="st" aria-label="Наверх"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
-        <a href="#value">Ценность</a>
+<!-- ═══ HEADER ═══ -->
+<header class="site-header" id="sh">
+  <div class="w">
+    <div class="hbar">
+      <a class="brand" href="#top"><span class="bm">АШ</span> Александр Широков</a>
+      <nav class="dnav" aria-label="Навигация">
         <a href="#architecture">Система</a>
-        <a href="#approach">Подход</a>
-        <a href="#experience">Опыт</a>
-        <a href="#competencies">Компетенции</a>
-        <a href="#audience">Для кого</a>
-        <a href="#contact">Контакты</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#formats">Форматы</a><a href="#competencies">Стек</a>
+        <a href="#notes">Заметки</a>
+        <a href="#about">Обо мне</a>
       </nav>
+      <a class="btn btn-p dcta" href="#contact" style="min-height:40px;padding:0 18px;font-size:.83rem">Связаться</a>
+      <button class="ham" id="ham" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
-  </header>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Мобильная навигация">
+  <a href="#architecture">Система</a><a href="#cases">Кейсы</a>
+  <a href="#formats">Форматы</a><a href="#competencies">Стек</a><a href="#notes">Заметки</a><a href="#about">Обо мне</a>
+  <a href="#contact" class="btn btn-p ms">Связаться</a>
+</nav>
 
-  <main id="top">
-    <section class="hero section-block">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">IT Infrastructure Engineer / System Architect</p>
-          <h1>Широков Александр Павлович</h1>
-          <p class="hero-role">Инженер IT-инфраструктуры / Системный архитектор</p>
-          <p class="hero-text">
-            Проектирую и поддерживаю IT-инфраструктуру без простоев и хаоса.
-          </p>
-          <p class="hero-subtext">
-            Сети, серверы, безопасность и инженерные решения — как единая система.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Связаться</a>
-            <a class="button button-secondary" href="#approach">Как я работаю</a>
+<main id="top">
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <!-- Animated network SVG -->
+  <svg class="hero-svg" viewBox="0 0 1300 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <filter id="sf"><feGaussianBlur stdDeviation="1.5"/></filter>
+    </defs>
+    <!-- Connection lines with flowing dash -->
+    <line x1="200" y1="160" x2="440" y2="300" stroke="#4589F5" stroke-width=".9" stroke-opacity=".2" stroke-dasharray="5,7"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="3.8s" repeatCount="indefinite"/></line>
+    <line x1="440" y1="300" x2="720" y2="220" stroke="#4589F5" stroke-width=".9" stroke-opacity=".2" stroke-dasharray="5,7"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="4.8s" repeatCount="indefinite"/></line>
+    <line x1="720" y1="220" x2="1020" y2="360" stroke="#0FDDD0" stroke-width=".9" stroke-opacity=".16" stroke-dasharray="5,7"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="4.2s" repeatCount="indefinite"/></line>
+    <line x1="440" y1="300" x2="560" y2="520" stroke="#4589F5" stroke-width=".8" stroke-opacity=".16" stroke-dasharray="4,8"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="5.8s" repeatCount="indefinite"/></line>
+    <line x1="560" y1="520" x2="860" y2="600" stroke="#4589F5" stroke-width=".8" stroke-opacity=".16" stroke-dasharray="4,8"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="5.2s" repeatCount="indefinite"/></line>
+    <line x1="200" y1="160" x2="260" y2="440" stroke="#4589F5" stroke-width=".7" stroke-opacity=".12" stroke-dasharray="3,9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="6.8s" repeatCount="indefinite"/></line>
+    <line x1="1020" y1="360" x2="860" y2="600" stroke="#0FDDD0" stroke-width=".7" stroke-opacity=".12" stroke-dasharray="3,9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="6.2s" repeatCount="indefinite"/></line>
+    <line x1="260" y1="440" x2="560" y2="520" stroke="#4589F5" stroke-width=".6" stroke-opacity=".1" stroke-dasharray="3,9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="7.5s" repeatCount="indefinite"/></line>
+    <line x1="720" y1="220" x2="560" y2="520" stroke="#4589F5" stroke-width=".6" stroke-opacity=".1" stroke-dasharray="3,9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="8s" repeatCount="indefinite"/></line>
+    <line x1="860" y1="600" x2="1120" y2="680" stroke="#0FDDD0" stroke-width=".6" stroke-opacity=".1" stroke-dasharray="3,9"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="6s" repeatCount="indefinite"/></line>
+    <!-- Pulsing nodes -->
+    <circle cx="200" cy="160" r="5.5" fill="#4589F5" fill-opacity=".58"><animate attributeName="r" values="5.5;7.5;5.5" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="200" cy="160" r="15" fill="none" stroke="#4589F5" stroke-width=".9" stroke-opacity=".18"><animate attributeName="r" values="13;24;13" dur="3.2s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".25;0;.25" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="440" cy="300" r="8" fill="#4589F5" fill-opacity=".75"><animate attributeName="r" values="8;11;8" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="440" cy="300" r="19" fill="none" stroke="#4589F5" stroke-width="1" stroke-opacity=".2"><animate attributeName="r" values="16;30;16" dur="4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".28;0;.28" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="220" r="6" fill="#0FDDD0" fill-opacity=".62"><animate attributeName="r" values="6;8.5;6" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="220" r="14" fill="none" stroke="#0FDDD0" stroke-width=".9" stroke-opacity=".18"><animate attributeName="r" values="12;22;12" dur="3.8s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".22;0;.22" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1020" cy="360" r="5.5" fill="#4589F5" fill-opacity=".5"><animate attributeName="r" values="5.5;7;5.5" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="520" r="7" fill="#4589F5" fill-opacity=".68"><animate attributeName="r" values="7;9.5;7" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="600" r="5.5" fill="#0FDDD0" fill-opacity=".52"><animate attributeName="r" values="5.5;7;5.5" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="260" cy="440" r="4" fill="#4589F5" fill-opacity=".4"><animate attributeName="r" values="4;5.5;4" dur="6.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="680" r="4" fill="#0FDDD0" fill-opacity=".38"><animate attributeName="r" values="4;5;4" dur="5.5s" repeatCount="indefinite"/></circle>
+    <!-- Travelling data packets -->
+    <circle r="2.8" fill="#4589F5" fill-opacity=".95"><animateMotion dur="5s" repeatCount="indefinite" path="M200,160 L440,300 L720,220 L1020,360"/></circle>
+    <circle r="2.2" fill="#0FDDD0" fill-opacity=".9"><animateMotion dur="7s" repeatCount="indefinite" begin="1.5s" path="M440,300 L560,520 L860,600 L1120,680"/></circle>
+    <circle r="2" fill="#4589F5" fill-opacity=".75"><animateMotion dur="6.2s" repeatCount="indefinite" begin=".8s" path="M200,160 L260,440 L560,520"/></circle>
+    <circle r="2.2" fill="#4589F5" fill-opacity=".8"><animateMotion dur="4.8s" repeatCount="indefinite" begin="2.2s" path="M720,220 L560,520 L860,600"/></circle>
+    <circle r="1.8" fill="#0FDDD0" fill-opacity=".7"><animateMotion dur="5.5s" repeatCount="indefinite" begin="3s" path="M1020,360 L860,600 L1120,680"/></circle>
+  </svg>
+
+  <div class="w">
+    <div class="hero-grid">
+      <div class="rl">
+        <div class="hero-pill"><span class="ldot"></span> Открыт для новых проектов</div>
+        <h1 class="d1 hname">
+          <span class="ha">Широков</span>
+          <span class="hb gtext">Александр</span>
+        </h1>
+        <p class="hlead">
+          Проектирую инфраструктуру, которая работает как <strong>единая система</strong> —
+          от физической сети до серверов, сервисов, безопасности и мониторинга.
+        </p>
+        <div class="hbtns">
+          <a class="btn btn-p" href="#architecture">Посмотреть подход</a>
+          <a class="btn btn-g" href="#contact">Связаться</a>
+        </div>
+        <div class="hkpi" aria-label="Ключевые показатели">
+          <div class="hki"><span class="hki-n" data-count="15" data-sfx="+">0</span><span class="hki-l">лет в IT</span></div>
+          <div class="hki"><span class="hki-n" data-count="5">0</span><span class="hki-l">кейсов</span></div>
+          <div class="hki"><span class="hki-n ac" data-count="0">0</span><span class="hki-l">критических простоев</span></div>
+        </div>
+        <div class="hchain" role="list" aria-label="Уровни инфраструктуры">
+          <span class="hcn">Физика</span><span class="hca">→</span>
+          <span class="hcn">Сеть</span><span class="hca">→</span>
+          <span class="hcn">Серверы</span><span class="hca">→</span>
+          <span class="hcn">Сервисы</span><span class="hca">→</span>
+          <span class="hcn">Контроль</span><span class="hca">→</span>
+          <span class="hcn">Рост</span>
+        </div>
+      </div>
+      <div class="hphoto rr">
+        <div class="hpf" id="hpf">
+          <img id="hero-img" alt="Александр Широков — инженер IT-инфраструктуры" loading="eager">
+          <div class="pc pc-tl" aria-hidden="true"></div><div class="pc pc-br" aria-hidden="true"></div>
+          <div class="pc pc-tr" aria-hidden="true"></div><div class="pc pc-bl" aria-hidden="true"></div>
+          <div class="phbadge">
+            <div><div class="phbn">Широков А.П.</div><div class="phbr">IT Infrastructure Engineer · Евпатория / Remote</div></div>
+            <span class="chip chip-c" style="font-size:.68rem">Доступен</span>
           </div>
-          <ul class="hero-points" aria-label="Ключевые направления">
-            <li><i class="fa-solid fa-diagram-project"></i> Архитектура без хаоса</li>
-            <li><i class="fa-solid fa-server"></i> Управляемая инфраструктура</li>
-            <li><i class="fa-solid fa-shield-halved"></i> Надежность для бизнеса</li>
-          </ul>
         </div>
-
-        <div class="hero-visual reveal">
-          <div class="hero-card portrait-card">
-            <div class="photo-frame">
-              <img
-                src="assets/profile-photo.jpg"
-                alt="Широков Александр Павлович"
-                loading="eager"
-              >
-              <div class="photo-placeholder" aria-hidden="true">
-                <span>Портрет IT-специалиста</span>
-                <small>Добавьте фото в assets/profile-photo.jpg</small>
-              </div>
-            </div>
-            <div class="status-badge">
-              <span class="status-dot"></span>
-              Системный подход к стабильной IT-среде
-            </div>
-          </div>
-
-          <div class="hero-sidecards">
-            <article class="info-card glow-card">
-              <span class="card-label">Главный фокус</span>
-              <strong>Инфраструктура, которая работает предсказуемо</strong>
-              <p>Без хаотичных правок, зависимостей на одного человека и постоянных аварийных действий.</p>
-            </article>
-            <article class="info-card">
-              <span class="card-label">Результат</span>
-              <strong>Контроль, масштабируемость, устойчивость</strong>
-              <p>IT-среда остается понятной, поддерживаемой и готовой к росту нагрузки.</p>
-            </article>
-          </div>
-        </div>
+        <div class="pf pf1" aria-hidden="true">MikroTik · VLAN</div>
+        <div class="pf pf2" aria-hidden="true">Zabbix · мониторинг</div>
+        <div class="pf pf3" aria-hidden="true">Hyper-V · серверы</div>
       </div>
-    </section>
-
-    <section class="section-block" id="value">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Ключевая ценность</p>
-          <h2>IT должно работать как система, а не как набор случайных решений.</h2>
-          <p>Фокусируюсь не на “латании” проблем, а на создании понятной и устойчивой инфраструктуры.</p>
-        </div>
-
-        <div class="value-grid">
-          <article class="glass-card reveal">
-            <i class="fa-solid fa-gauge-high"></i>
-            <h3>Минимизирую простои</h3>
-            <p>Снижаю количество критических сбоев за счет логичной архитектуры, контроля и профилактики.</p>
-          </article>
-          <article class="glass-card reveal">
-            <i class="fa-solid fa-layer-group"></i>
-            <h3>Строю управляемую инфраструктуру</h3>
-            <p>Каждый участок системы имеет понятную роль, связь с остальными узлами и прогнозируемое поведение.</p>
-          </article>
-          <article class="glass-card reveal">
-            <i class="fa-solid fa-broom-ball"></i>
-            <h3>Устраняю хаос в IT</h3>
-            <p>Убираю лишнюю сложность, непрозрачные зависимости и постоянное “ручное спасение” инфраструктуры.</p>
-          </article>
-          <article class="glass-card reveal">
-            <i class="fa-solid fa-gears"></i>
-            <h3>Делаю систему автономнее</h3>
-            <p>Инфраструктура должна работать стабильно без постоянного вмешательства и держаться на процессах, а не на случайности.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block" id="architecture">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Как устроена инфраструктура</p>
-          <h2>Смотрю на IT как на связанную архитектуру, а не на набор отдельных задач.</h2>
-          <p>Каждый уровень должен быть логично встроен в общую систему и поддерживать следующий.</p>
-        </div>
-
-        <div class="architecture-chain">
-          <article class="architecture-step reveal">
-            <div class="step-icon"><i class="fa-solid fa-users"></i></div>
-            <div class="step-body">
-              <h3>Пользователи</h3>
-              <p>Рабочие места, доступ к данным и привычные сценарии работы.</p>
-              <span>Зачем: чтобы IT поддерживало процессы, а не мешало им.</span>
-            </div>
-          </article>
-          <div class="architecture-arrow reveal" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></div>
-
-          <article class="architecture-step reveal">
-            <div class="step-icon"><i class="fa-solid fa-network-wired"></i></div>
-            <div class="step-body">
-              <h3>Сеть</h3>
-              <p>Основа связности, сегментации и предсказуемого обмена между узлами.</p>
-              <span>Зачем: чтобы нагрузка, доступ и точки отказа были под контролем.</span>
-            </div>
-          </article>
-          <div class="architecture-arrow reveal" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></div>
-
-          <article class="architecture-step reveal">
-            <div class="step-icon"><i class="fa-solid fa-server"></i></div>
-            <div class="step-body">
-              <h3>Серверы и сервисы</h3>
-              <p>Ключевые роли, корпоративные сервисы и логика размещения задач.</p>
-              <span>Зачем: чтобы инфраструктура оставалась стабильной и масштабируемой.</span>
-            </div>
-          </article>
-          <div class="architecture-arrow reveal" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></div>
-
-          <article class="architecture-step reveal">
-            <div class="step-icon"><i class="fa-solid fa-binoculars"></i></div>
-            <div class="step-body">
-              <h3>Мониторинг и контроль</h3>
-              <p>Наблюдаемость, диагностика и раннее обнаружение проблем до сбоев.</p>
-              <span>Зачем: чтобы реагировать на риски до того, как они влияют на бизнес.</span>
-            </div>
-          </article>
-          <div class="architecture-arrow reveal" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></div>
-
-          <article class="architecture-step reveal">
-            <div class="step-icon"><i class="fa-solid fa-shield-halved"></i></div>
-            <div class="step-body">
-              <h3>Безопасность и доступ</h3>
-              <p>Контроль прав, защищенные сценарии доступа и снижение внутренних рисков.</p>
-              <span>Зачем: чтобы система была не только удобной, но и защищенной.</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block" id="approach">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Мой подход</p>
-          <h2>Инженерные принципы, на которых строится надежная инфраструктура.</h2>
-        </div>
-
-        <div class="principles-grid">
-          <article class="approach-item reveal">
-            <i class="fa-solid fa-magnifying-glass-chart"></i>
-            <h3>Сначала анализ, потом решение</h3>
-            <p>Сначала разбираю архитектуру, зависимости и реальные причины проблемы, а уже потом выбираю инструмент.</p>
-          </article>
-          <article class="approach-item reveal">
-            <i class="fa-solid fa-link-slash"></i>
-            <h3>Минимизация точек отказа</h3>
-            <p>Убираю лишние зависимости и слабые места, чтобы один сбой не рушил всю систему.</p>
-          </article>
-          <article class="approach-item reveal">
-            <i class="fa-solid fa-square-check"></i>
-            <h3>Простота = надежность</h3>
-            <p>Чем понятнее схема и логика инфраструктуры, тем проще ее поддерживать и развивать.</p>
-          </article>
-          <article class="approach-item reveal">
-            <i class="fa-solid fa-repeat"></i>
-            <h3>Автоматизация повторяющихся задач</h3>
-            <p>Снижаю долю ручных операций там, где процессы можно сделать предсказуемыми.</p>
-          </article>
-          <article class="approach-item reveal">
-            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
-            <h3>Масштабируемость на будущее</h3>
-            <p>Решения должны выдерживать рост пользователей, сервисов и требований без полной перестройки.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block" id="experience">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Практический опыт</p>
-          <h2>Показываю не инструмент, а логику: проблема, решение, результат.</h2>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card reveal">
-            <div class="project-header">
-              <h3>Построение сети с нуля</h3>
-              <span>Стабильность</span>
-            </div>
-            <p><strong>Проблема:</strong> разрозненная сеть без структуры приводит к перегрузкам и конфликтам.</p>
-            <p><strong>Решение:</strong> сегментация, логичное распределение нагрузки и упорядоченная схема доступа.</p>
-            <p><strong>Результат:</strong> сеть работает стабильно и предсказуемо даже при росте количества узлов.</p>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-header">
-              <h3>Организация удаленного доступа</h3>
-              <span>Доступ</span>
-            </div>
-            <p><strong>Проблема:</strong> сотрудникам нужен доступ к ресурсам вне офиса без лишних рисков.</p>
-            <p><strong>Решение:</strong> выстраивание защищенного сценария удаленного подключения и контроля доступа.</p>
-            <p><strong>Результат:</strong> работа возможна из любой точки без хаоса и компромиссов по безопасности.</p>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-header">
-              <h3>Настройка системы мониторинга</h3>
-              <span>Контроль</span>
-            </div>
-            <p><strong>Проблема:</strong> проблемы замечают только после инцидентов и жалоб пользователей.</p>
-            <p><strong>Решение:</strong> организация контроля узлов, сервисов и важных параметров инфраструктуры.</p>
-            <p><strong>Результат:</strong> сбои выявляются заранее, а реагирование становится быстрее и точнее.</p>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-header">
-              <h3>Видеонаблюдение и физическая инфраструктура</h3>
-              <span>Объекты</span>
-            </div>
-            <p><strong>Проблема:</strong> объекту нужен единый контроль физической среды и наблюдения.</p>
-            <p><strong>Решение:</strong> монтаж, интеграция оборудования и увязка системы с общей IT-логикой объекта.</p>
-            <p><strong>Результат:</strong> появляется прозрачный контроль зоны и предсказуемая эксплуатация оборудования.</p>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-header">
-              <h3>Стабилизация нестабильной IT-среды</h3>
-              <span>Архитектура</span>
-            </div>
-            <p><strong>Проблема:</strong> “всё работает через раз”, нет понятной схемы и опоры на процессы.</p>
-            <p><strong>Решение:</strong> ревизия инфраструктуры, устранение слабых мест и выстраивание логичной структуры.</p>
-            <p><strong>Результат:</strong> среда становится управляемой, а поддержка перестает быть постоянным пожаротушением.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block" id="competencies">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Компетенции</p>
-          <h2>Ключевые зоны ответственности в инфраструктуре.</h2>
-        </div>
-
-        <div class="competencies-grid">
-          <article class="skill-card reveal">
-            <div class="skill-top">
-              <i class="fa-solid fa-network-wired"></i>
-              <div>
-                <h3>Сети</h3>
-                <p>Связность, сегментация, логика доступа и устойчивость работы узлов.</p>
-              </div>
-            </div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-top">
-              <i class="fa-solid fa-server"></i>
-              <div>
-                <h3>Серверная инфраструктура</h3>
-                <p>Размещение сервисов, роли, ресурсы и управляемость среды.</p>
-              </div>
-            </div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-top">
-              <i class="fa-solid fa-binoculars"></i>
-              <div>
-                <h3>Мониторинг и контроль</h3>
-                <p>Наблюдаемость, уведомления, диагностика и контроль состояния системы.</p>
-              </div>
-            </div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-top">
-              <i class="fa-solid fa-shield-halved"></i>
-              <div>
-                <h3>Безопасность</h3>
-                <p>Доступ, базовые политики защиты, резервирование и снижение рисков.</p>
-              </div>
-            </div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-top">
-              <i class="fa-solid fa-headset"></i>
-              <div>
-                <h3>Поддержка пользователей</h3>
-                <p>Рабочие места, инциденты, сопровождение и стабильность повседневной работы.</p>
-              </div>
-            </div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-top">
-              <i class="fa-solid fa-screwdriver-wrench"></i>
-              <div>
-                <h3>Физическая инфраструктура</h3>
-                <p>Монтаж, кабельная среда, размещение оборудования и работа на объекте.</p>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block" id="audience">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Для кого это</p>
-          <h2>Где инженерный подход к инфраструктуре дает максимальную пользу.</h2>
-        </div>
-
-        <div class="audience-grid">
-          <article class="glass-card reveal">
-            <i class="fa-solid fa-building"></i>
-            <h3>Малый и средний бизнес</h3>
-            <p>Когда нужна стабильная IT-среда без избыточной сложности и лишних затрат.</p>
-          </article>
-          <article class="glass-card reveal">
-            <i class="fa-solid fa-video"></i>
-            <h3>Объекты с видеонаблюдением</h3>
-            <p>Когда цифровая и физическая инфраструктура должны работать как единое целое.</p>
-          </article>
-          <article class="glass-card reveal">
-            <i class="fa-solid fa-triangle-exclamation"></i>
-            <h3>Нестабильная IT-среда</h3>
-            <p>Когда нужно навести порядок, убрать узкие места и вернуть управляемость.</p>
-          </article>
-          <article class="glass-card reveal">
-            <i class="fa-solid fa-wave-square"></i>
-            <h3>Там, где “всё работает через раз”</h3>
-            <p>Когда постоянные сбои стали нормой и инфраструктуре нужна новая логика.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block" id="contact">
-      <div class="container">
-        <div class="contact-grid">
-          <div class="contact-panel reveal">
-            <p class="eyebrow">Контакты</p>
-            <h2>Готов обсудить проектирование, стабилизацию и развитие IT-инфраструктуры.</h2>
-            <p>
-              Если вам нужен специалист, который смотрит на инфраструктуру как на систему,
-              используйте телефон, email или форму ниже.
-            </p>
-
-            <div class="contact-list">
-              <a href="tel:+79786770274"><i class="fa-solid fa-phone"></i> +7 978 677 02 74</a>
-              <a href="mailto:gs.shirokov.ap@gmail.com"><i class="fa-solid fa-envelope"></i> gs.shirokov.ap@gmail.com</a>
-            </div>
-
-            <div class="contact-actions">
-              <a class="button button-primary" href="tel:+79786770274">Позвонить</a>
-              <a class="button button-secondary" href="mailto:gs.shirokov.ap@gmail.com">Написать email</a>
-            </div>
-          </div>
-
-          <form class="contact-form glass-card reveal" id="contact-form">
-            <p class="form-title">Форма обратной связи</p>
-
-            <label>
-              <span>Имя</span>
-              <input type="text" name="name" placeholder="Ваше имя" required>
-            </label>
-
-            <label>
-              <span>Email</span>
-              <input type="email" name="email" placeholder="example@mail.com" required>
-            </label>
-
-            <label>
-              <span>Сообщение</span>
-              <textarea name="message" rows="5" placeholder="Кратко опишите ваш запрос" required></textarea>
-            </label>
-
-            <button class="button button-primary" type="submit">Отправить сообщение</button>
-            <p class="form-note" id="form-note" aria-live="polite"></p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© 2026 Широков Александр Павлович. Все права защищены.</p>
-      <a href="#top">Наверх</a>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <script src="script.js"></script>
+<!-- ═══ MARQUEE ═══ -->
+<div class="mq-band" aria-label="Технологический стек">
+  <p class="mq-lbl">Технологический стек</p>
+  <div class="mq-mask">
+    <div class="mq-row">
+      <span class="mqi">MikroTik</span><span class="mqi">TP-Link Omada</span><span class="mqi">Hyper-V</span><span class="mqi">Windows Server 2025</span><span class="mqi">Linux</span><span class="mqi">Zabbix</span><span class="mqi">Synology NAS</span><span class="mqi">FreePBX</span><span class="mqi">Trassir</span><span class="mqi">1С</span><span class="mqi">Active Directory</span><span class="mqi">VPN / IPsec</span><span class="mqi">VLAN</span><span class="mqi">DNS / DHCP</span><span class="mqi">RDS</span><span class="mqi">Backup &amp; DR</span><span class="mqi">СКС / Оптика</span><span class="mqi">PoE</span><span class="mqi">Kubernetes →</span><span class="mqi">Docker</span><span class="mqi">Ansible</span>
+      <span class="mqi">MikroTik</span><span class="mqi">TP-Link Omada</span><span class="mqi">Hyper-V</span><span class="mqi">Windows Server 2025</span><span class="mqi">Linux</span><span class="mqi">Zabbix</span><span class="mqi">Synology NAS</span><span class="mqi">FreePBX</span><span class="mqi">Trassir</span><span class="mqi">1С</span><span class="mqi">Active Directory</span><span class="mqi">VPN / IPsec</span><span class="mqi">VLAN</span><span class="mqi">DNS / DHCP</span><span class="mqi">RDS</span><span class="mqi">Backup &amp; DR</span><span class="mqi">СКС / Оптика</span><span class="mqi">PoE</span><span class="mqi">Kubernetes →</span><span class="mqi">Docker</span><span class="mqi">Ansible</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ STATEMENT ═══ -->
+<div class="stmt rv">
+  <div class="w">
+    <span class="label">Ключевой принцип</span>
+    <h2 class="d2" style="margin-bottom:38px">Инфраструктура — это система,<br>а не набор устройств.</h2>
+    <div class="scrow" role="list">
+      <span class="scn">Физика</span><span class="scplus">+</span>
+      <span class="scn">Сеть</span><span class="scplus">+</span>
+      <span class="scn">Серверы</span><span class="scplus">+</span>
+      <span class="scn">Сервисы</span><span class="scplus">+</span>
+      <span class="scn">Безопасность</span><span class="scplus">+</span>
+      <span class="scn">Мониторинг</span><span class="scplus">+</span>
+      <span class="scn">Резервирование</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══ STATS BAND ═══ -->
+<div class="stats-band">
+  <div class="w">
+    <div class="stats-grid">
+      <div class="stat-item rv">
+        <span class="stat-n" data-target="15" data-suffix="+">0+</span>
+        <span class="stat-label">лет в IT-инфраструктуре</span>
+        <div class="stat-sep"></div>
+      </div>
+      <div class="stat-item rv" style="transition-delay:60ms">
+        <span class="stat-n" data-target="7">0</span>
+        <span class="stat-label">уровней в каждой системе</span>
+        <div class="stat-sep"></div>
+      </div>
+      <div class="stat-item rv" style="transition-delay:120ms">
+        <span class="stat-n"><em>5</em></span>
+        <span class="stat-label">кейсов в портфолио</span>
+        <div class="stat-sep"></div>
+      </div>
+      <div class="stat-item rv" style="transition-delay:180ms">
+        <span class="stat-n"><em>0</em></span>
+        <span class="stat-label">критических простоев по вине инфраструктуры</span>
+        <div class="stat-sep"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ ARCHITECTURE ═══ -->
+<section class="sec" id="architecture">
+  <div class="w">
+    <header class="rv" style="margin-bottom:52px">
+      <span class="label" style="display:block;margin-bottom:16px">Как я вижу инфраструктуру</span>
+      <h2 class="d2" style="margin-bottom:14px">Связанная система,<br>а не набор задач.</h2>
+      <p class="lead" style="max-width:54ch">Нажмите на уровень — увидите, что в него входит.</p>
+    </header>
+    <div class="arch-list rv" id="arch-list">
+      <div class="al"><button class="al-btn" aria-expanded="false"><span class="al-n">01</span><span class="al-title">Физическая инфраструктура</span><span class="al-hint">кабели · питание · монтаж · маркировка</span><span class="al-chev"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="al-body"><div class="al-chips"><span class="chip chip-n">Кабельные линии</span><span class="chip chip-n">Оптоволокно</span><span class="chip chip-n">PoE</span><span class="chip chip-n">Серверная</span><span class="chip chip-n">Монтаж оборудования</span><span class="chip chip-n">Маркировка</span><span class="chip chip-n">ИБП / питание</span></div></div></div>
+      <div class="al"><button class="al-btn" aria-expanded="false"><span class="al-n">02</span><span class="al-title">Сеть</span><span class="al-hint">маршрутизация · сегментация · Wi-Fi · VPN</span><span class="al-chev"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="al-body"><div class="al-chips"><span class="chip chip-b">VLAN</span><span class="chip chip-b">Маршрутизация</span><span class="chip chip-b">Wi-Fi</span><span class="chip chip-b">VPN / IPsec</span><span class="chip chip-b">DHCP / DNS</span><span class="chip chip-b">QoS</span><span class="chip chip-b">MikroTik</span><span class="chip chip-b">TP-Link Omada</span></div></div></div>
+      <div class="al"><button class="al-btn" aria-expanded="false"><span class="al-n">03</span><span class="al-title">Серверы и виртуализация</span><span class="al-hint">Hyper-V · Windows Server · Linux</span><span class="al-chev"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="al-body"><div class="al-chips"><span class="chip chip-b">Hyper-V</span><span class="chip chip-b">Windows Server 2025</span><span class="chip chip-b">Linux</span><span class="chip chip-b">Active Directory</span><span class="chip chip-b">Synology NAS</span><span class="chip chip-b">RDS / RDP</span></div></div></div>
+      <div class="al"><button class="al-btn" aria-expanded="false"><span class="al-n">04</span><span class="al-title">Сервисы</span><span class="al-hint">телефония · видеонаблюдение · 1С</span><span class="al-chev"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="al-body"><div class="al-chips"><span class="chip chip-n">FreePBX / IP-телефония</span><span class="chip chip-n">Trassir / CCTV</span><span class="chip chip-n">1С</span><span class="chip chip-n">Удалённый доступ</span><span class="chip chip-n">Внутренние сервисы</span></div></div></div>
+      <div class="al"><button class="al-btn" aria-expanded="false"><span class="al-n">05</span><span class="al-title">Мониторинг и резервирование</span><span class="al-hint">Zabbix · DR · бэкапы · алерты</span><span class="al-chev"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="al-body"><div class="al-chips"><span class="chip chip-b">Zabbix</span><span class="chip chip-b">Уведомления</span><span class="chip chip-b">Резервные копии</span><span class="chip chip-b">DR-планы</span><span class="chip chip-b">Журналы событий</span></div></div></div>
+      <div class="al"><button class="al-btn" aria-expanded="false"><span class="al-n">06</span><span class="al-title">Безопасность и контроль доступа</span><span class="al-hint">разделение · изоляция · политики</span><span class="al-chev"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="al-body"><div class="al-chips"><span class="chip chip-n">Разделение прав</span><span class="chip chip-n">Изоляция сегментов</span><span class="chip chip-n">VPN-контроль</span><span class="chip chip-n">Политики доступа</span></div></div></div>
+      <div class="al"><button class="al-btn" aria-expanded="false"><span class="al-n">07</span><span class="al-title">Развитие и масштабирование</span><span class="al-hint">документация · автоматизация · DevOps</span><span class="al-chev"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="al-body"><div class="al-chips"><span class="chip chip-c">Документирование</span><span class="chip chip-c">Автоматизация</span><span class="chip chip-c">Kubernetes</span><span class="chip chip-c">IaC / Ansible</span><span class="chip chip-c">Docker</span><span class="chip chip-c">DevOps →</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRINCIPLE ═══ -->
+<div class="prin-band">
+  <div class="w">
+    <div class="prin-inner">
+      <div class="rl"><p class="prin-q">Сначала <em>архитектура</em>.<br>Потом оборудование.</p></div>
+      <div class="rr"><p class="prin-a">Сначала понять задачу, зависимости и точки отказа — после выбирать конкретное оборудование и ПО. Инструмент вторичен. Логика системы — первична.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ PROCESS ═══ -->
+<section class="sec" style="background:var(--bg1)" id="process">
+  <div class="w">
+    <header class="rv" style="margin-bottom:48px">
+      <span class="label" style="display:block;margin-bottom:16px">Как я работаю</span>
+      <h2 class="d2">Процесс, а не набор услуг.</h2>
+    </header>
+    <div class="proc-grid rv">
+      <div class="ps"><span class="ps-n">01</span><div><h4>Анализ</h4><p>Что существует? Где проблема? Какие ограничения?</p><div class="ps-tags"><span class="chip chip-n">аудит</span><span class="chip chip-n">диагностика</span></div></div></div>
+      <div class="ps"><span class="ps-n">02</span><div><h4>Проектирование</h4><p>Как выглядит система? Где точки отказа? Запас на рост?</p><div class="ps-tags"><span class="chip chip-n">схема</span><span class="chip chip-n">архитектура</span></div></div></div>
+      <div class="ps"><span class="ps-n">03</span><div><h4>Реализация</h4><p>Настройка, монтаж, интеграция, тестирование.</p><div class="ps-tags"><span class="chip chip-n">монтаж</span><span class="chip chip-n">конфигурация</span></div></div></div>
+      <div class="ps"><span class="ps-n">04</span><div><h4>Контроль</h4><p>Мониторинг, резервирование, отказоустойчивость.</p><div class="ps-tags"><span class="chip chip-b">Zabbix</span><span class="chip chip-n">DR</span></div></div></div>
+      <div class="ps"><span class="ps-n">05</span><div><h4>Развитие</h4><p>Документирование, оптимизация, масштабирование.</p><div class="ps-tags"><span class="chip chip-c">docs</span><span class="chip chip-c">scale</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHAT I SOLVE ═══ -->
+<section class="sec" style="padding-top:0" id="solve">
+  <div class="w">
+    <header class="rv" style="margin-bottom:48px">
+      <span class="label" style="display:block;margin-bottom:16px">Что я решаю</span>
+      <h2 class="d2" style="margin-bottom:14px">Задача → логика → результат.</h2>
+      <p class="lead">Не перечень технологий — понимание задач, которые за ними стоят.</p>
+    </header>
+    <div class="slv-grid">
+      <article class="card sv rv"><span class="sv-cat">Сеть</span><h4 class="sv-title">Сеть работает нестабильно</h4><div class="sv-chain"><span class="sv-t">анализ топологии</span><span class="sv-arr">→</span><span class="sv-t">сегментация</span><span class="sv-arr">→</span><span class="sv-t">перераспределение</span><span class="sv-arr">→</span><span class="sv-t">контроль</span></div></article>
+      <article class="card sv rv" style="transition-delay:50ms"><span class="sv-cat">Доступ</span><h4 class="sv-title">Нужен безопасный удалённый доступ</h4><div class="sv-chain"><span class="sv-t">модель доступа</span><span class="sv-arr">→</span><span class="sv-t">защищённый канал</span><span class="sv-arr">→</span><span class="sv-t">ограничения</span><span class="sv-arr">→</span><span class="sv-t">контроль</span></div></article>
+      <article class="card sv rv" style="transition-delay:100ms"><span class="sv-cat">Серверы</span><h4 class="sv-title">Сервисы размещены хаотично</h4><div class="sv-chain"><span class="sv-t">зависимости</span><span class="sv-arr">→</span><span class="sv-t">виртуализация</span><span class="sv-arr">→</span><span class="sv-t">резервирование</span></div></article>
+      <article class="card sv rv"><span class="sv-cat">Мониторинг</span><h4 class="sv-title">Проблемы обнаруживают слишком поздно</h4><div class="sv-chain"><span class="sv-t">мониторинг</span><span class="sv-arr">→</span><span class="sv-t">уведомления</span><span class="sv-arr">→</span><span class="sv-t">анализ</span><span class="sv-arr">→</span><span class="sv-t">профилактика</span></div></article>
+      <article class="card sv rv" style="transition-delay:50ms"><span class="sv-cat">Рост</span><h4 class="sv-title">Объект расширяется</h4><div class="sv-chain"><span class="sv-t">проектирование с запасом</span><span class="sv-arr">→</span><span class="sv-t">масштабируемая схема</span><span class="sv-arr">→</span><span class="sv-t">документация</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CASES ═══ -->
+<section class="sec" style="background:var(--bg1)" id="cases">
+  <div class="w">
+    <header class="rv" style="margin-bottom:52px">
+      <span class="label" style="display:block;margin-bottom:16px">Кейсы</span>
+      <h2 class="d2" style="margin-bottom:14px">Реальные задачи.</h2>
+      <p class="lead">Названия объектов не раскрываются. Задачи и подход — реальные.</p>
+    </header>
+    <div class="cases-grid">
+      <article class="card cc rv"><div class="cc-top"><h4>Модернизация сетевой инфраструктуры</h4><span class="cc-num">01 / NETWORK</span></div><div class="cc-rows"><div class="ccr"><span class="ccrk">Задача</span><span class="ccrv">Сеть росла хаотично — конфликты, перегрузки, непредсказуемые сбои.</span></div><div class="ccr"><span class="ccrk">Подход</span><span class="ccrv">Пересмотр топологии, VLAN-сегментация, централизованное управление.</span></div><div class="ccr"><span class="ccrk">Итог</span><span class="ccrv"><strong>Понятная архитектура и возможность расширения без перестройки.</strong></span></div></div></article>
+      <article class="card cc rv" style="transition-delay:55ms"><div class="cc-top"><h4>Серверная инфраструктура</h4><span class="cc-num">02 / SERVER</span></div><div class="cc-rows"><div class="ccr"><span class="ccrk">Задача</span><span class="ccrv">Несколько сервисов на единой платформе с изоляцией ролей.</span></div><div class="ccr"><span class="ccrk">Подход</span><span class="ccrv">Виртуализация Hyper-V, разделение ролей, резервирование.</span></div><div class="ccr"><span class="ccrk">Итог</span><span class="ccrv"><strong>Управляемая среда с масштабированием без замены железа.</strong></span></div></div></article>
+      <article class="card cc rv" style="transition-delay:110ms"><div class="cc-top"><h4>Удалённый доступ</h4><span class="cc-num">03 / SECURITY</span></div><div class="cc-rows"><div class="ccr"><span class="ccrk">Задача</span><span class="ccrv">Безопасный доступ к внутренним ресурсам для сотрудников вне офиса.</span></div><div class="ccr"><span class="ccrk">Подход</span><span class="ccrv">VPN-туннель, маршрутизация по ролям, ограничение доступа к сегментам.</span></div><div class="ccr"><span class="ccrk">Итог</span><span class="ccrv"><strong>Контролируемый доступ без раскрытия инфраструктуры наружу.</strong></span></div></div></article>
+      <article class="card cc rv"><div class="cc-top"><h4>Система видеонаблюдения</h4><span class="cc-num">04 / CCTV</span></div><div class="cc-rows"><div class="ccr"><span class="ccrk">Задача</span><span class="ccrv">Большая система камер — стабильная сеть, PoE, хранение и контроль.</span></div><div class="ccr"><span class="ccrk">Подход</span><span class="ccrv">Выделенный сегмент, PoE-коммутация, серверная Trassir, мониторинг.</span></div><div class="ccr"><span class="ccrk">Итог</span><span class="ccrv"><strong>Единая инфраструктура вместо набора разрозненных устройств.</strong></span></div></div></article>
+      <article class="card cc rv" style="transition-delay:55ms"><div class="cc-top"><h4>Физическая инфраструктура</h4><span class="cc-num">05 / PHYSICAL</span></div><div class="cc-rows"><div class="ccr"><span class="ccrk">Задача</span><span class="ccrv">Нельзя нормально эксплуатировать оборудование без правильной физической среды.</span></div><div class="ccr"><span class="ccrk">Подход</span><span class="ccrv">Кабельные линии, коммутация, оптика, PoE, монтаж, маркировка.</span></div><div class="ccr"><span class="ccrk">Итог</span><span class="ccrv"><strong>Физическая основа, на которой строится нормальная IT-инфраструктура.</strong></span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MANIFESTO QUOTE ═══ -->
+<div class="manifesto rv">
+  <div class="w">
+    <div class="manifesto-inner">
+      <p class="manifesto-q">
+        «Хорошая инфраструктура — та, которую<br>
+        <span>не замечают</span>. Она просто работает.»
+      </p>
+      <p class="manifesto-attr">— Принцип работы</p>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══ FORMATS ═══ -->
+<section class="sec" style="padding-top:0" id="formats">
+  <div class="w">
+    <header class="rv" style="margin-bottom:52px">
+      <span class="label" style="display:block;margin-bottom:16px">Форматы работы</span>
+      <h2 class="d2" style="margin-bottom:14px">Как мы можем<br>работать вместе.</h2>
+      <p class="lead">Выбор зависит от задачи — разовый проект, постоянное сопровождение или консультация.</p>
+    </header>
+    <div class="fmt-grid">
+      <article class="card fmt-card rv">
+        <div class="fmt-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <div class="fmt-body">
+          <h3>Разовый проект</h3>
+          <p>Конкретная задача с чёткими рамками: аудит, настройка, модернизация или запуск нового объекта. Фиксированный объём и результат.</p>
+          <div class="fmt-meta">
+            <span class="chip chip-n">Аудит сети</span>
+            <span class="chip chip-n">Настройка серверов</span>
+            <span class="chip chip-n">Запуск объекта</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card fmt-card rv" style="transition-delay:55ms">
+        <div class="fmt-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/><path d="M8 12h8M12 8v8"/></svg>
+        </div>
+        <div class="fmt-body">
+          <h3>Постоянное сопровождение</h3>
+          <p>Регулярная поддержка инфраструктуры: мониторинг, обновления, реакция на инциденты и профилактика. Для тех, кому нужна стабильность.</p>
+          <div class="fmt-meta">
+            <span class="chip chip-n">Мониторинг</span>
+            <span class="chip chip-n">Инциденты</span>
+            <span class="chip chip-n">Профилактика</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card fmt-card rv" style="transition-delay:110ms">
+        <div class="fmt-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="fmt-body">
+          <h3>Консультация и аудит</h3>
+          <p>Анализ текущей инфраструктуры, выявление слабых мест и конкретные рекомендации по улучшению — без долгосрочных обязательств.</p>
+          <div class="fmt-meta">
+            <span class="chip chip-b">Онлайн</span>
+            <span class="chip chip-b">На объекте</span>
+            <span class="chip chip-n">Отчёт + рекомендации</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card fmt-card rv" style="transition-delay:165ms">
+        <div class="fmt-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <div class="fmt-body">
+          <h3>Проектирование с нуля</h3>
+          <p>Полный цикл: от анализа задачи и проектирования архитектуры до монтажа, настройки и документирования готовой системы.</p>
+          <div class="fmt-meta">
+            <span class="chip chip-c">Полный цикл</span>
+            <span class="chip chip-n">Физика + логика</span>
+            <span class="chip chip-n">Документация</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COMPETENCIES ═══ -->
+<section class="sec" id="competencies">
+  <div class="w">
+    <header class="rv" style="margin-bottom:52px">
+      <span class="label" style="display:block;margin-bottom:16px">Компетенции</span>
+      <h2 class="d2">Шесть направлений.<br>Одна система.</h2>
+    </header>
+    <div class="bento">
+      <article class="card bc rv"><div class="bc-ico"><svg viewBox="0 0 24 24"><path d="M22 12H2"/><path d="M5.45 5.11L2 12v6a2 2 0 002 2h16a2 2 0 002-2v-6l-3.45-6.89A2 2 0 0016.76 4H7.24a2 2 0 00-1.79 1.11z"/><line x1="6" y1="16" x2="6.01" y2="16"/><line x1="10" y1="16" x2="10.01" y2="16"/></svg></div><span class="bc-n">01 · NETWORK</span><h4>Сети и маршрутизация</h4><p>Сегментация, маршрутизация, Wi-Fi, VPN — логичное разделение и связность.</p><div class="bc-tags"><span class="chip chip-b">MikroTik</span><span class="chip chip-b">VLAN</span><span class="chip chip-b">VPN</span><span class="chip chip-n">Omada</span></div></article>
+      <article class="card bc rv" style="transition-delay:55ms"><div class="bc-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="5" rx="1"/><rect x="2" y="11" width="20" height="5" rx="1"/><circle cx="6" cy="5.5" r="1" fill="currentColor" stroke="none"/><circle cx="6" cy="13.5" r="1" fill="currentColor" stroke="none"/></svg></div><span class="bc-n">02 · SERVER</span><h4>Серверная инфраструктура</h4><p>Роли, сервисы, AD, RDS — управляемая среда с логичной структурой.</p><div class="bc-tags"><span class="chip chip-b">Windows Server</span><span class="chip chip-b">Linux</span><span class="chip chip-n">AD</span></div></article>
+      <article class="card bc rv" style="transition-delay:110ms"><div class="bc-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div><span class="bc-n">03 · VIRTUALIZATION</span><h4>Виртуализация</h4><p>Изолированные VM с правильным распределением ресурсов.</p><div class="bc-tags"><span class="chip chip-b">Hyper-V</span><span class="chip chip-n">Synology</span><span class="chip chip-c">Docker →</span></div></article>
+      <article class="card bc rv"><div class="bc-ico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div><span class="bc-n">04 · SECURITY</span><h4>Доступ и защита</h4><p>Политики, изоляция, VPN — контроль над тем, кто что видит.</p><div class="bc-tags"><span class="chip chip-b">VPN</span><span class="chip chip-n">Политики</span><span class="chip chip-n">Изоляция</span></div></article>
+      <article class="card bc rv" style="transition-delay:55ms"><div class="bc-ico"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 4-8"/><circle cx="7" cy="16" r="1.5" fill="currentColor" stroke="none"/></svg></div><span class="bc-n">05 · MONITORING</span><h4>Мониторинг</h4><p>Zabbix, алерты, бэкапы — проблемы до того, как их заметят.</p><div class="bc-tags"><span class="chip chip-b">Zabbix</span><span class="chip chip-n">Alerts</span><span class="chip chip-n">DR</span></div></article>
+      <article class="card bc rv" style="transition-delay:110ms"><div class="bc-ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></svg></div><span class="bc-n">06 · PHYSICAL</span><h4>Физическая инфраструктура</h4><p>СКС, оптика, PoE, монтаж — то, на чём держится всё остальное.</p><div class="bc-tags"><span class="chip chip-b">СКС</span><span class="chip chip-b">Оптика</span><span class="chip chip-b">PoE</span></div></article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ GROWTH VECTOR ═══ -->
+<section class="sec" style="background:var(--bg1)" id="growth">
+  <div class="w">
+    <div class="growth-inner">
+      <div class="rv">
+        <span class="label" style="display:block;margin-bottom:16px">Вектор развития</span>
+        <h2 class="d2" style="margin-bottom:20px">Куда движется<br>инфраструктура.</h2>
+        <p>Системное администрирование — отправная точка. Следующий уровень — автоматизация, оркестрация и работа с инфраструктурой как с кодом. Это и есть DevOps.</p>
+      </div>
+      <div class="growth-right rv" style="transition-delay:80ms">
+        <div class="growth-track" role="list">
+          <div class="gt-item" role="listitem">
+            <span class="gt-dot done"></span>
+            <span class="gt-name">Сетевая инфраструктура</span>
+            <span class="gt-status done-s">освоено</span>
+          </div>
+          <div class="gt-item" role="listitem">
+            <span class="gt-dot done"></span>
+            <span class="gt-name">Серверы и виртуализация</span>
+            <span class="gt-status done-s">освоено</span>
+          </div>
+          <div class="gt-item" role="listitem">
+            <span class="gt-dot done"></span>
+            <span class="gt-name">Мониторинг и observability</span>
+            <span class="gt-status done-s">освоено</span>
+          </div>
+          <div class="gt-item" role="listitem">
+            <span class="gt-dot done"></span>
+            <span class="gt-name">Физическая инфраструктура</span>
+            <span class="gt-status done-s">освоено</span>
+          </div>
+          <div class="gt-item" role="listitem">
+            <span class="gt-dot current"></span>
+            <span class="gt-name">Docker и контейнеризация</span>
+            <span class="gt-status cur-s">в процессе</span>
+          </div>
+          <div class="gt-item" role="listitem">
+            <span class="gt-dot next"></span>
+            <span class="gt-name">Kubernetes и оркестрация</span>
+            <span class="gt-status">следующий</span>
+          </div>
+          <div class="gt-item" role="listitem">
+            <span class="gt-dot next"></span>
+            <span class="gt-name">IaC — Ansible, Terraform</span>
+            <span class="gt-status">следующий</span>
+          </div>
+          <div class="gt-item" role="listitem">
+            <span class="gt-dot next"></span>
+            <span class="gt-name">CI/CD и автоматизация</span>
+            <span class="gt-status">следующий</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PHYSICAL ═══ -->
+<section class="sec" style="background:var(--bg1)" id="physical">
+  <div class="w">
+    <div class="phys-grid">
+      <div class="rl">
+        <span class="label" style="display:block;margin-bottom:20px">Физическая инфраструктура</span>
+        <h2 class="d2" style="margin-bottom:20px">Инфраструктура начинается не с сервера.</h2>
+        <p class="lead">Идеальная схема на бумаге ничего не стоит, если физическая инфраструктура собрана плохо. Это то, что отличает системного инженера.</p>
+      </div>
+      <div class="phys-items rr">
+        <div class="pi"><span class="pi-dot"></span><span class="pi-txt">Кабельные трассы и маркировка</span><span class="pi-tag">основа</span></div>
+        <div class="pi"><span class="pi-dot"></span><span class="pi-txt">Коммутационное оборудование</span><span class="pi-tag">монтаж</span></div>
+        <div class="pi"><span class="pi-dot"></span><span class="pi-txt">Оптоволокно между зданиями</span><span class="pi-tag">магистраль</span></div>
+        <div class="pi"><span class="pi-dot"></span><span class="pi-txt">PoE для камер и точек Wi-Fi</span><span class="pi-tag">питание</span></div>
+        <div class="pi"><span class="pi-dot"></span><span class="pi-txt">Организация серверной</span><span class="pi-tag">среда</span></div>
+        <div class="pi"><span class="pi-dot"></span><span class="pi-txt">Тестирование линий и документация</span><span class="pi-tag">контроль</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="sec" id="about">
+  <div class="w">
+    <div class="about-grid">
+      <div class="about-fw rl">
+        <div class="about-frame">
+          <img id="about-img" alt="Широков Александр Павлович" loading="lazy">
+          <div class="pc pc-tl" aria-hidden="true"></div>
+          <div class="pc pc-br" aria-hidden="true"></div>
+          <div class="pc pc-tr" aria-hidden="true"></div>
+          <div class="pc pc-bl" aria-hidden="true"></div>
+          <div class="about-badge">
+            <div>
+              <div class="about-badge-n">Широков А.П.</div>
+              <div class="about-badge-r">IT Infrastructure · 15+ лет</div>
+            </div>
+            <span class="chip chip-g" style="font-size:.68rem">Евпатория</span>
+          </div>
+        </div>
+        <div class="apf apf1" aria-hidden="true">FreePBX · телефония</div>
+        <div class="apf apf2" aria-hidden="true">Synology · NAS</div>
+        <div class="apf apf3" aria-hidden="true">Trassir · CCTV</div>
+      </div>
+      <div class="about-text rr">
+        <span class="label">Обо мне</span>
+        <h2 class="d2" style="margin-bottom:26px">Александр<br>Широков</h2>
+        <p>Занимаюсь IT-инфраструктурой не только через интерфейсы. Мне интересна <strong>вся система целиком</strong> — от кабеля и оборудования до серверов, сервисов и мониторинга.</p>
+        <p>Не интересно просто «поднять сервер». Интереснее понять, как это встроено в систему, где точки отказа, и как сделать так, чтобы изменение одного компонента не ломало остальное.</p>
+        <p style="color:var(--dim);font-size:.86rem;margin-bottom:0">Евпатория · Удалённо / на объекте</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRINCIPLES ═══ -->
+<section class="sec" style="background:var(--bg1);padding-top:0" id="principles">
+  <div class="w">
+    <header class="rv" style="margin-bottom:48px">
+      <span class="label" style="display:block;margin-bottom:16px">Подход</span>
+      <h2 class="d2">Инженерные принципы.</h2>
+    </header>
+    <div class="plist rv">
+      <div class="pri"><span class="pri-n">01</span><div><h4>Сначала понять</h4><p>Не лечить симптом, не разобравшись в причине. Сначала анализ — потом решение.</p></div></div>
+      <div class="pri"><span class="pri-n">02</span><div><h4>Проектировать с запасом</h4><p>Инфраструктура должна учитывать завтрашние задачи, а не только сегодняшние.</p></div></div>
+      <div class="pri"><span class="pri-n">03</span><div><h4>Минимизировать точки отказа</h4><p>Если один компонент падает — вся система не должна исчезать.</p></div></div>
+      <div class="pri"><span class="pri-n">04</span><div><h4>Делать понятно</h4><p>Хорошая инфраструктура понятна не только её автору.</p></div></div>
+      <div class="pri"><span class="pri-n">05</span><div><h4>Документировать</h4><p>То, что существует только в голове специалиста — потенциальная точка отказа.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ NOTES ═══ -->
+<section class="sec" id="notes">
+  <div class="w">
+    <header class="rv" style="margin-bottom:52px">
+      <span class="label" style="display:block;margin-bottom:16px">Заметки инженера</span>
+      <h2 class="d2" style="margin-bottom:14px">Мысли изнутри.</h2>
+      <p class="lead">Не инструкции — наблюдения из практики.</p>
+    </header>
+    <div class="notes-grid">
+      <article class="card nc rv" data-n="0" role="button" tabindex="0"><div class="nc-cat"><span class="chip chip-b">NETWORK</span><span style="font-size:.68rem;color:var(--dim)">7 мин</span></div><h4>Почему хороший сервер не спасёт плохую сеть</h4><p>Инфраструктуру строят «снизу вверх» — и сталкиваются с тем, что «всё равно тормозит». Причина почти всегда одна.</p><div class="nc-meta"><span>2026</span><span>Практика</span></div></article>
+      <article class="card nc rv" style="transition-delay:55ms" data-n="1" role="button" tabindex="0"><div class="nc-cat"><span class="chip chip-c">INFRASTRUCTURE</span><span style="font-size:.68rem;color:var(--dim)">5 мин</span></div><h4>Когда VLAN действительно нужен</h4><p>Многие применяют VLAN потому что «так принято». Когда это меняет ситуацию, а когда только усложняет.</p><div class="nc-meta"><span>2026</span><span>Архитектура</span></div></article>
+      <article class="card nc rv" style="transition-delay:110ms" data-n="2" role="button" tabindex="0"><div class="nc-cat"><span class="chip chip-b">OBSERVABILITY</span><span style="font-size:.68rem;color:var(--dim)">6 мин</span></div><h4>Резервное копирование — это не наличие копии</h4><p>Большинство проблем с backup обнаруживаются в момент, когда копия уже нужна. Об иллюзии защиты.</p><div class="nc-meta"><span>2026</span><span>Безопасность</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- Note modal -->
+<div class="nmod" id="nmod" role="dialog" aria-modal="true">
+  <div class="nmod-inner">
+    <button class="nmod-back" id="nmod-back">
+      <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+      Назад к заметкам
+    </button>
+    <div id="nmod-c"></div>
+  </div>
+</div>
+
+<!-- ═══ CTA ═══ -->
+<div class="cta-band rv">
+  <div class="w">
+    <h2 class="d2" style="margin-bottom:16px">Есть задача?</h2>
+    <p>Расскажите, что происходит. Разберёмся вместе — где проблема и что с ней делать.</p>
+    <div class="cta-btns">
+      <a class="btn btn-p" href="#contact">Написать Александру</a>
+      <a class="btn btn-g" href="tel:+79786770274">Позвонить</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="sec" style="background:var(--bg1)" id="contact">
+  <div class="w">
+    <div class="ct-grid">
+      <div class="card ct-left rl">
+        <span class="label">Контакты</span>
+        <h2 class="d2" style="font-size:clamp(1.9rem,4vw,3.4rem);margin-bottom:14px">Есть задача,<br>которую нужно решить?</h2>
+        <span class="lead" style="margin-bottom:34px;display:block">Первичная консультация — бесплатно.</span>
+        <div class="ct-links">
+          <a class="clink" href="tel:+79786770274"><div class="cl-ico"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>+7 978 677 02 74</a>
+          <a class="clink" href="mailto:gs.shirokov.ap@gmail.com"><div class="cl-ico"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>gs.shirokov.ap@gmail.com</a>
+        </div>
+        <div class="ct-btns">
+          <a class="btn btn-p" href="tel:+79786770274">Позвонить</a>
+          <a class="btn btn-g" href="mailto:gs.shirokov.ap@gmail.com">Написать email</a>
+        </div>
+      </div>
+      <div class="card ct-form rr">
+        <p class="form-ttl">Написать сообщение</p>
+        <form id="cf" action="https://formspree.io/f/mzepqvjk" method="POST" novalidate aria-describedby="fnote">
+          <div class="ff"><label for="fn">Имя</label><input id="fn" type="text" name="name" placeholder="Александр" required autocomplete="name" aria-describedby="fn-error"><p class="field-error" id="fn-error"></p></div>
+          <div class="ff"><label for="fe">Email</label><input id="fe" type="email" name="email" placeholder="mail@example.com" required autocomplete="email" aria-describedby="fe-error"><p class="field-error" id="fe-error"></p></div>
+          <div class="ff"><label for="fm">Сообщение</label><textarea id="fm" name="message" rows="4" placeholder="Кратко — что происходит?" required aria-describedby="fm-error"></textarea><p class="field-error" id="fm-error"></p></div>
+          <button class="btn btn-p" type="submit" style="width:100%;justify-content:center">Отправить сообщение</button>
+          <p class="fnote" id="fnote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="w">
+    <div class="foot-grid rv">
+      <div class="foot-col">
+        <h4>Навигация</h4>
+        <a href="#architecture">Система</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#formats">Форматы работы</a>
+        <a href="#formats">Форматы</a><a href="#competencies">Стек</a>
+        <a href="#notes">Заметки</a>
+        <a href="#about">Обо мне</a>
+      </div>
+      <div class="foot-col foot-contacts">
+        <h4>Контакты</h4>
+        <a href="tel:+79786770274">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +7 978 677 02 74
+        </a>
+        <a href="mailto:gs.shirokov.ap@gmail.com">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          gs.shirokov.ap@gmail.com
+        </a>
+        <a href="#contact">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Написать сообщение
+        </a>
+      </div>
+      <div class="foot-col">
+        <h4>Специализация</h4>
+        <a href="#architecture">Сетевая инфраструктура</a>
+        <a href="#architecture">Виртуализация</a>
+        <a href="#architecture">Мониторинг</a>
+        <a href="#architecture">Физическая инфраструктура</a>
+        <a href="#growth">DevOps →</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="foot-brand2">Александр Широков<span>Infrastructure Engineering · Евпатория</span></div>
+      <span class="foot-copy2">© 2026 Широков А.П. Все права защищены.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
 </body>
 </html>
